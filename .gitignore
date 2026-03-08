@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Lock files
+package-lock.json
+
+# Metadata & Docs
+metadata.json
+README.md
+
+# Misc
+nul
+
+# Duplicate VR folder
+public/goo2sson2/
